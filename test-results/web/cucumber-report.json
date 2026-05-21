@@ -4,190 +4,195 @@
     "elements": [
       {
         "description": "",
-        "id": "saucedemo-login-and-product-tests;verify-successful-login-with-valid-credentials",
+        "id": "launch-amazon-website;navigate-to-grocery-and-add-product-to-cart",
         "keyword": "Scenario",
-        "line": 4,
-        "name": "Verify successful login with valid credentials",
+        "line": 8,
+        "name": "Navigate to grocery and add product to cart",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1444380699
+              "duration": 1484135400
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
-            "line": 5,
-            "name": "I am on the SauceDemo login page",
+            "line": 4,
+            "name": "I opened amazon website",
             "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:12"
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:5"
             },
             "result": {
               "status": "passed",
-              "duration": 3649835500
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 6,
-            "name": "I enter valid username and password",
-            "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:19"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 68523999
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "I click on the login button",
-            "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:27"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 100931400
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 8,
-            "name": "I should be redirected to the products page",
-            "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:23"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 29462900
+              "duration": 3397695500
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
             "line": 9,
-            "name": "I select a product from the product list",
+            "name": "I click on Everyday essentials",
             "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:31"
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:18"
             },
             "result": {
               "status": "passed",
-              "duration": 100272099
+              "duration": 2758929599
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 10,
-            "name": "I should be navigated to the product details page",
+            "name": "I should be able to see Groceries",
             "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:56"
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:22"
             },
             "result": {
               "status": "passed",
-              "duration": 322099
+              "duration": 394124200
             }
           },
           {
             "arguments": [],
-            "keyword": "And ",
+            "keyword": "When ",
             "line": 11,
-            "name": "I click on the Add to Cart button",
+            "name": "I click on Groceries",
             "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:51"
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:28"
             },
             "result": {
               "status": "passed",
-              "duration": 58221499
+              "duration": 832038899
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
             "line": 12,
-            "name": "I click on the cart icon",
+            "name": "I should be navigated to Grocery page",
             "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:39"
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:32"
             },
             "result": {
               "status": "passed",
-              "duration": 88672200
+              "duration": 351388899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "I select the product",
+            "match": {
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 933793400
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 13,
-            "name": "the product should be added to the cart",
-            "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:43"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 24649500
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
             "line": 14,
-            "name": "verify product details in the cart",
+            "name": "I should be navigated to product details page",
             "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:47"
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:44"
             },
             "result": {
               "status": "passed",
-              "duration": 16540199
+              "duration": 45104399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "I click on add to cart button",
+            "match": {
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1176409600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "I should be able to see the product in cart",
+            "match": {
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2837700
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 15,
-            "name": "I click on Remove button",
+            "line": 17,
+            "name": "I verify the product price is \"25\"",
             "match": {
-              "location": "src\\test\\web\\steps\\saucedemoSteps.ts:60"
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:58"
             },
             "result": {
               "status": "passed",
-              "duration": 53915300
+              "duration": 519604300
             }
           },
           {
-            "keyword": "After",
-            "hidden": true,
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "I click on Proceed to checkout button",
+            "match": {
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:66"
+            },
             "result": {
               "status": "passed",
-              "duration": 389929299
+              "duration": 1464304300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "I should be navigated to sign in page",
+            "match": {
+              "location": "src\\test\\web\\steps\\amazonSteps.ts:70"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 53230599
             }
           }
         ],
         "tags": [
           {
-            "name": "@saucedemo",
+            "name": "@amazon",
             "line": 1
           }
         ],
         "type": "scenario"
       }
     ],
-    "id": "saucedemo-login-and-product-tests",
+    "id": "launch-amazon-website",
     "line": 2,
     "keyword": "Feature",
-    "name": "SauceDemo Login and Product Tests",
+    "name": "Launch Amazon website",
     "tags": [
       {
-        "name": "@saucedemo",
+        "name": "@amazon",
         "line": 1
       }
     ],
-    "uri": "src\\test\\web\\features\\saucedemo.feature"
+    "uri": "src\\test\\web\\features\\amazon.feature"
   }
 ]

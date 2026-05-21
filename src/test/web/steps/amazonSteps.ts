@@ -20,13 +20,13 @@ await this.page.locator("//div[@class='nav-div']//a[text()='Everyday Essentials'
   });
 
 Then('I should be able to see Groceries', async function (){
- const text1 =  this.page.locator("//span[text()=' Groceries ']");
+ const text1 =  this.page.locator("//a[text()='See Grocery']");
  const textValue = await text1.textContent();
- expect(textValue).toContain('Groceries');
+ expect(textValue).toContain('See Grocery');
   });
 
 When('I click on Groceries', async function (){
-await this.page.locator("//span[text()=' Groceries ']").click();
+await this.page.locator("//a[text()='See Grocery']").click();
   });
 
 Then('I should be navigated to Grocery page', async function (){

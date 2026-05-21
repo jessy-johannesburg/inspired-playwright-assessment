@@ -29,6 +29,7 @@ export class GrandPrixPage {
   }
 
   async clickFormula1(): Promise<void> {
+    await this.page.waitForTimeout(3000);
     await this.page.locator(this.FORMULA_1).click();
 
   }
